@@ -1,0 +1,12 @@
+{
+  "compilerOptions": {
+    "esModuleInterop": true,
+    "module": "NodeNext",
+    "strict": true
+  },
+  "files": [
+    "index.ts",
+    "eslint-import-resolver-vite.d.ts",
+    "eslint.config.ts"
+  ]
+}
